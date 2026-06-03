@@ -1,0 +1,6 @@
+{
+  "name": "AnganSahayak AI",
+  "description": "Smart workforce support platform for Anganwadi workers to streamline child tracking, nutrition monitoring, vaccinations, and generate automated reports with AI assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
